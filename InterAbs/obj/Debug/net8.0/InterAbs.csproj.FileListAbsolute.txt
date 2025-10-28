@@ -1,0 +1,14 @@
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\bin\Debug\net8.0\InterAbs.exe
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\bin\Debug\net8.0\InterAbs.deps.json
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\bin\Debug\net8.0\InterAbs.runtimeconfig.json
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\bin\Debug\net8.0\InterAbs.dll
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\bin\Debug\net8.0\InterAbs.pdb
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.AssemblyInfo.cs
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.dll
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\refint\InterAbs.dll
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.pdb
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\InterAbs.genruntimeconfig.cache
+C:\Users\student\Desktop\map201\ruhin`s task\InterAbs\InterAbs\obj\Debug\net8.0\ref\InterAbs.dll
